@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuri Ignacio Leal Jaque | Fullstack Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; scroll-behavior: smooth; }
+        .navbar { background-color: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #334155; }
+        .hero-section { padding: 120px 0 80px; background: radial-gradient(circle at top right, #1e293b, #0f172a); }
+        .text-gradient { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        /* Tarjetas de Proyectos */
+        .card { background-color: #1e293b; border: 1px solid #334155; border-radius: 12px; transition: all 0.3s ease; height: 100%; }
+        .card:hover { transform: translateY(-5px); border-color: #38bdf8; box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.3); }
+        
+        /* Sección Quién Soy */
+        .about-section { background-color: #111827; border-radius: 20px; padding: 40px; border: 1px solid #1e293b; }
+        .skill-badge { background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); color: #38bdf8; padding: 5px 15px; border-radius: 20px; display: inline-block; margin: 5px; font-size: 0.9rem; }
+        
+        /* Caso de Estudio */
+        .case-study-box { background: linear-gradient(145deg, #1e293b, #0f172a); border-radius: 20px; border: 1px solid #38bdf8; padding: 50px; }
+        
+        footer { background-color: #020617; border-top: 1px solid #334155; padding: 60px 0; }
+        .footer-link { color: #94a3b8; text-decoration: none; transition: color 0.3s; font-size: 1.8rem; margin: 0 15px; }
+        .footer-link:hover { color: #38bdf8; }
+        .btn-primary { background-color: #38bdf8; border: none; color: #0f172a; font-weight: 600; }
+        .btn-primary:hover { background-color: #7dd3fc; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">YURI LEAL <span class="text-gradient">JAQUE</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">Quién Soy</a></li>
+                <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#caso-estudio">Caso de Estudio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-2 fw-bold mb-3 mt-4">Full Stack <span class="text-gradient">Developer</span> & QA</h1>
+        <p class="lead text-secondary mx-auto" style="max-width: 800px;">
+            Construyendo soluciones robustas con la precisión del área salud y la creatividad del mundo audiovisual.
+        </p>
+    </div>
+</header>
+
+<main class="container my-5">
+    
+    <section id="about" class="about-section mb-5 shadow-lg">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h2 class="text-gradient fw-bold mb-4">Sobre mí</h2>
+                <p class="mb-3">Soy un <strong>desarrollador Full Stack en formación</strong> con background en el área de salud y audiovisual, lo que me ha permitido desarrollar una mirada multidisciplinaria orientada a la resolución de problemas y al trabajo colaborativo.</p>
+                <p class="mb-3 text-secondary">Cuento con experiencia laboral tanto en el ámbito tecnológico como hospitalario, lo que ha fortalecido habilidades como la comunicación efectiva, la adaptabilidad y la gestión del trabajo en equipo.</p>
+                <p class="mb-4">Me caracterizo por mi proactividad, entusiasmo por el aprendizaje continuo y una alta motivación por enfrentar nuevos desafíos dentro del área tecnológica, con especial interés en el desarrollo web y la calidad del software.</p>
+                
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="fw-bold text-white mb-3">Stack Tecnológico</h5>
+                        <div class="d-flex flex-wrap">
+                            <span class="skill-badge">Python / Django</span>
+                            <span class="skill-badge">PostgreSQL</span>
+                            <span class="skill-badge">Docker</span>
+                            <span class="skill-badge">QA Testing</span>
+                            <span class="skill-badge">HTML/CSS/Bootstrap 5</span>
+                            <span class="skill-badge">Git / GitHub</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mt-4 mt-md-0">
+                        <h5 class="fw-bold text-white mb-3">Soft Skills</h5>
+                        <div class="d-flex flex-wrap">
+                            <span class="skill-badge">Comunicación Efectiva</span>
+                            <span class="skill-badge">Gestión de Equipos</span>
+                            <span class="skill-badge">Resolución Multidisciplinaria</span>
+                            <span class="skill-badge">Adaptabilidad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center d-none d-lg-block">
+                <i class="bi bi-person-workspace text-gradient" style="font-size: 10rem;"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="py-5">
+        <h2 class="text-center mb-5 fw-bold">Portafolio de <span class="text-gradient">Proyectos</span></h2>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="card p-3 shadow">
+                    <div class="card-body">
+                        <h4 class="fw-bold text-gradient mb-3">Portafolio Web Pro</h4>
+                        <p class="text-secondary small"><strong>Stack:</strong> Django 5, PostgreSQL, Docker</p>
+                        <p class="card-text">Proyecto orquestado completamente con Docker para demostrar buenas prácticas de ingeniería: arquitectura desacoplada, gestión profesional de variables de entorno e infraestructura reproducible.</p>
+                        <ul class="small text-secondary">
+                            <li>Contenedor Web Django</li>
+                            <li>Persistencia segura con Volúmenes Docker</li>
+                            <li>Infraestructura escalable y aislada</li>
+                        </ul>
+                        <a href="https://github.com/yurilealjaque/Portafolio-Yuri-Leal-Jaque.git" target="_blank" class="btn btn-primary btn-sm w-100 mt-2">Ver en GitHub <i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card p-3 shadow">
+                    <div class="card-body">
+                        <h4 class="fw-bold text-gradient mb-3">Nutridata Frontend</h4>
+                        <p class="text-secondary small"><strong>Stack:</strong> React 19, Vite, Material UI</p>
+                        <p class="card-text">Sistema moderno para explorar y gestionar productos nutricionales. Implementa React Router 7, búsqueda avanzada, carrito de compras y favoritos.</p>
+                        <ul class="small text-secondary">
+                            <li>Autenticación simulada client-side</li>
+                            <li>Diseño responsivo con Material UI</li>
+                            <li>Gestión de estado eficiente</li>
+                        </ul>
+                        <a href="https://github.com/yurilealjaque/nutridata-frontend.git" target="_blank" class="btn btn-primary btn-sm w-100 mt-2">Ver en GitHub <i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card p-3 shadow">
+                    <div class="card-body">
+                        <h4 class="fw-bold text-gradient mb-3">Alke Wallet 💸</h4>
+                        <p class="text-secondary small"><strong>Stack:</strong> Python, Django, SQLite</p>
+                        <p class="card-text">Billetera virtual diseñada para centralizar transacciones financieras. Enfocada en la seguridad del usuario y validación de lógica de negocio compleja.</p>
+                        <ul class="small text-secondary">
+                            <li>Gestión de saldo en tiempo real</li>
+                            <li>Historial detallado de movimientos</li>
+                            <li>Autenticación y protección de datos</li>
+                        </ul>
+                        <a href="https://github.com/yurilealjaque/Talento_Digital_AlkeWallet-Django-Version2.git" target="_blank" class="btn btn-primary btn-sm w-100 mt-2">Ver en GitHub <i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="caso-estudio" class="py-5">
+        <div class="case-study-box shadow-lg">
+            <h2 class="text-gradient fw-bold mb-4">Caso de Estudio: Orquestación Profesional</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="text-white fw-bold">Descripción de la actividad:</p>
+                    <p class="text-secondary small">Desarrollo de un ecosistema web moderno utilizando Django como núcleo y PostgreSQL, operando bajo contenedores Docker.</p>
+                    <p class="text-white fw-bold">Desafío Principal:</p>
+                    <p class="text-secondary small">Implementar persistencia de datos segura en entornos aislados y manejar variables de entorno para proteger credenciales críticas.</p>
+                    <p class="text-white fw-bold">Solución propuesta:</p>
+                    <p class="text-secondary small">Se utilizó Docker Compose para la orquestación y <code>django-environ</code> para la gestión de secretos.</p>
+                </div>
+                <div class="col-md-6 border-start border-secondary ps-4">
+                    <p class="small"><strong>Métricas de impacto:</strong> Despliegue 100% reproducible y automatizado.</p>
+                    <p class="small"><strong>Habilidades aplicadas:</strong> DevOps, Backend Development, QA Automation.</p>
+                    <p class="small"><strong>Aprendizaje:</strong> Comprensión total del ciclo de despliegue profesional y seguridad de datos.</p>
+                    <p class="small"><strong>Justificación:</strong> Este proyecto demuestra mi capacidad para gestionar el ciclo de vida completo de una aplicación profesional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer id="contacto" class="text-center">
+    <div class="container">
+        <h3 class="fw-bold mb-4">Contacto Profesional</h3>
+        <p class="text-secondary mb-4">Santiago, Chile | Disponible para nuevos desafíos tecnológicos.</p>
+        <div class="mb-4">
+            <a href="https://github.com/yurilealjaque" target="_blank" class="footer-link"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/yuri-ignacio-leal-jaque" target="_blank" class="footer-link"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:yuri.ignacio.lj@gmail.com" class="footer-link"><i class="bi bi-envelope-at-fill"></i></a>
+        </div>
+        <hr class="w-25 mx-auto border-secondary my-4">
+        <p class="text-secondary small mb-0">Yuri Ignacio Leal Jaque &copy; 2024</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
